@@ -1,0 +1,435 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Giribala & Satrujit | Forever Together</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  background: linear-gradient(135deg,#fff0f3,#ffe0e8,#fff7ed);
+  color: #70253c;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+header {
+  padding: 65px 20px 45px;
+  background: linear-gradient(135deg,#8e1538,#d83d66,#f18a9e);
+  color: white;
+}
+
+header h1 {
+  font-size: clamp(35px,8vw,65px);
+  margin-bottom: 15px;
+  letter-spacing: 2px;
+}
+
+header p {
+  font-size: 18px;
+  font-style: italic;
+}
+
+.heart {
+  font-size: 55px;
+  animation: beat 1.2s infinite;
+  display: inline-block;
+}
+
+@keyframes beat {
+  0%,100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+.container {
+  max-width: 850px;
+  margin: 30px auto;
+  padding: 15px;
+}
+
+.card {
+  background: rgba(255,255,255,.88);
+  padding: 30px 22px;
+  margin: 25px 0;
+  border-radius: 22px;
+  box-shadow: 0 8px 25px #a83d5a20;
+  border: 1px solid #f5c4d0;
+}
+
+h2 {
+  color: #a51e48;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+h3 {
+  margin: 18px 0 10px;
+  color: #a51e48;
+}
+
+p {
+  line-height: 1.9;
+  font-size: 16px;
+}
+
+.message {
+  text-align: left;
+  line-height: 2;
+}
+
+button {
+  background: linear-gradient(135deg,#a51e48,#e34c75);
+  color: white;
+  padding: 14px 27px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 16px;
+  margin: 12px 5px;
+  transition: .3s;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px #a51e4850;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 13px;
+  margin: 10px 0;
+  border: 1px solid #e6a5b7;
+  border-radius: 12px;
+  font-size: 15px;
+  background: #fffafb;
+  color: #70253c;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+label {
+  display: block;
+  text-align: left;
+  margin-top: 16px;
+  font-weight: bold;
+}
+
+.hidden {
+  display: none;
+}
+
+.option {
+  display: block;
+  width: 100%;
+  background: #fff0f4;
+  color: #8e1538;
+  border: 1px solid #edb4c4;
+  border-radius: 13px;
+  padding: 13px;
+  margin: 9px 0;
+  cursor: pointer;
+}
+
+.option.selected {
+  background: #a51e48;
+  color: white;
+}
+
+footer {
+  background: #8e1538;
+  color: white;
+  padding: 30px 15px;
+  margin-top: 50px;
+}
+
+#finalHeart {
+  font-size: 100px;
+  animation: join 2s ease-in-out infinite alternate;
+}
+
+@keyframes join {
+  from { transform: scale(.8); }
+  to { transform: scale(1.2); }
+}
+
+.sparkle {
+  position: fixed;
+  pointer-events: none;
+  animation: float 5s linear infinite;
+  z-index: 10;
+}
+
+@keyframes float {
+  0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+  20% { opacity: 1; }
+  100% { transform: translateY(-100px) rotate(360deg); opacity: 0; }
+}
+
+#status {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.small {
+  font-size: 13px;
+  opacity: .8;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="heart">♥</div>
+  <h1>Giribala & Satrujit</h1>
+  <p>A beautiful journey of love, trust and togetherness</p>
+  <p style="margin-top:20px">Two hearts. One lifetime. Endless memories.</p>
+  <button onclick="document.getElementById('story').scrollIntoView({behavior:'smooth'})">
+    Enter Their Love Story ♥
+  </button>
+</header>
+
+<div class="container">
+
+<section class="card" id="story">
+  <h2>♥ A Story Written in Love ♥</h2>
+
+  <div class="message">
+    <p>
+      Some stories are found in books, some are written in the stars,
+      but the most beautiful stories are the ones created by two people
+      who choose to walk through life together.
+    </p>
+
+    <p>
+      Dear Giribala and Satrujit,
+    </p>
+
+    <p>
+      Your journey together is a reminder that love is not simply about
+      beautiful moments or special occasions. It is about standing
+      beside each other through every chapter of life. It is about
+      understanding without words, caring without conditions and
+      finding happiness in even the smallest moments.
+    </p>
+
+    <p>
+      Through changing seasons, unexpected challenges and countless
+      memories, you have shared a journey that is uniquely yours.
+      Every laugh, every conversation, every celebration and every
+      little act of kindness has added another beautiful page to it.
+    </p>
+
+    <p>
+      A strong relationship is built not in a single day but through
+      thousands of little moments. It is built through patience,
+      respect, friendship, forgiveness and the decision to keep
+      choosing each other.
+    </p>
+
+    <p>
+      May your home always be filled with happiness, your days with
+      laughter and your hearts with peace. May the years ahead bring
+      even more adventures, wonderful memories and reasons to smile.
+    </p>
+
+    <p>
+      No matter how many years pass, may you always find the same
+      happiness in each other's company that brought you together.
+    </p>
+
+    <p>
+      Today is a celebration of your love, your friendship and
+      everything you have built together.
+    </p>
+
+    <p style="text-align:center;color:#b51f50;font-size:21px">
+      Happy Anniversary, Giribala & Satrujit! ♥
+    </p>
+  </div>
+</section>
+
+<section class="card">
+  <h2>♥ Let's Remember the Beginning</h2>
+  <p>Every beautiful story has a beginning. Tell us yours!</p>
+
+  <form id="loveForm">
+
+    <label>Who is answering?</label>
+    <select id="name" required>
+      <option value="">Choose your name</option>
+      <option>Giribala</option>
+      <option>Satrujit</option>
+    </select>
+
+    <label>1. How did you first meet?</label>
+    <div id="meetingOptions">
+      <button type="button" class="option" onclick="choose(this,'Through family')">Through family</button>
+      <button type="button" class="option" onclick="choose(this,'Through friends')">Through friends</button>
+      <button type="button" class="option" onclick="choose(this,'At school or college')">At school or college</button>
+      <button type="button" class="option" onclick="choose(this,'At a special event')">At a special event</button>
+      <button type="button" class="option" onclick="choose(this,'Somewhere unexpected')">Somewhere unexpected</button>
+      <button type="button" class="option" onclick="choose(this,'Other')">Other</button>
+    </div>
+    <input id="meeting" placeholder="Or describe how you met..." required>
+
+    <label>2. What was your first impression of each other?</label>
+    <textarea id="firstImpression" placeholder="Tell us about that first moment..." required></textarea>
+
+    <label>3. What is your favourite memory together?</label>
+    <textarea id="memory" placeholder="A trip, celebration, funny moment or anything special..." required></textarea>
+
+    <label>4. What makes your relationship special?</label>
+    <textarea id="bond" placeholder="What do you appreciate most about each other?" required></textarea>
+
+    <label>5. Write a special anniversary message for each other.</label>
+    <textarea id="message" placeholder="Write something from your heart..." required></textarea>
+
+    <button type="submit" id="submitButton">Send Our Memories ♥</button>
+    <p id="status"></p>
+  </form>
+</section>
+
+<section class="card">
+  <h2>♥ A Little Reminder</h2>
+  <p>
+    Love is not measured by the number of years spent together,
+    but by the happiness, care and memories shared throughout those years.
+  </p>
+  <p style="margin-top:15px">
+    May your story continue to be filled with beautiful chapters.
+  </p>
+</section>
+
+<section class="card hidden" id="ending">
+  <h2>Two Hearts, One Journey</h2>
+
+  <div id="finalHeart">♥</div>
+
+  <h2>Giribala + Satrujit</h2>
+
+  <p>
+    Two different lives, two beautiful hearts,
+    connected by one extraordinary journey.
+  </p>
+
+  <h3>Forever Together. Forever Loved.</h3>
+
+  <p>Happy Anniversary! ♥</p>
+</section>
+
+</div>
+
+<footer>
+  <h2 style="color:white">Giribala & Satrujit</h2>
+  <p>Made with love to celebrate a lifetime of togetherness.</p>
+  <p class="small">A story that deserves to last forever ♥</p>
+</footer>
+
+<script>
+
+// IMPORTANT: Paste your Google Apps Script Web App URL here.
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzD9D7QrWqeTY8Tr7uQm940Y6Hb9pPagci-8g9f067XcDrQkWvTz0jdLs9MobZ2wLng/exec";
+
+let selectedMeeting = "";
+
+function choose(button,value) {
+  document.querySelectorAll(".option").forEach(b => {
+    b.classList.remove("selected");
+  });
+
+  button.classList.add("selected");
+  selectedMeeting = value;
+  document.getElementById("meeting").value = value;
+}
+
+document.getElementById("loveForm").addEventListener("submit",
+async function(event) {
+
+  event.preventDefault();
+
+  const status = document.getElementById("status");
+  const submitButton = document.getElementById("submitButton");
+
+  const data = {
+    name: document.getElementById("name").value,
+    meeting: document.getElementById("meeting").value,
+    firstImpression: document.getElementById("firstImpression").value,
+    memory: document.getElementById("memory").value,
+    bond: document.getElementById("bond").value,
+    message: document.getElementById("message").value
+  };
+
+  if (!SCRIPT_URL.startsWith("https://script.google.com/")) {
+    status.textContent = "Please add your Google Apps Script URL first.";
+    return;
+  }
+
+  submitButton.disabled = true;
+  submitButton.textContent = "Sending your memories...";
+
+  try {
+    await fetch(SCRIPT_URL, {
+      method: "POST",
+      mode: "no-cors",
+      headers: {
+        "Content-Type": "text/plain;charset=utf-8"
+      },
+      body: JSON.stringify(data)
+    });
+
+    status.textContent =
+      "Your memories have been submitted! Thank you ♥";
+
+    document.getElementById("ending").classList.remove("hidden");
+
+    document.getElementById("ending").scrollIntoView({
+      behavior: "smooth"
+    });
+
+    document.getElementById("loveForm").reset();
+
+    document.querySelectorAll(".option").forEach(b => {
+      b.classList.remove("selected");
+    });
+
+    selectedMeeting = "";
+
+  } catch(error) {
+    status.textContent =
+      "Something went wrong. Please check your connection and try again.";
+  }
+
+  submitButton.disabled = false;
+  submitButton.textContent = "Send Our Memories ♥";
+});
+
+// Floating decorative hearts
+setInterval(() => {
+  const heart = document.createElement("div");
+  heart.className = "sparkle";
+  heart.textContent = "♥";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (15 + Math.random() * 20) + "px";
+  heart.style.color = "#e34c75";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 5000);
+}, 1000);
+
+</script>
+
+</body>
+</html>
